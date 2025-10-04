@@ -1,0 +1,52 @@
+/* src/screens/TopicSelectionScreen/TopicSelectionScreen.module.css */
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.container h2 {
+  color: #007bff; /* Primary blue color */
+  margin-bottom: 10px;
+}
+
+.container p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1.1em;
+}
+
+/* Grid layout for the topic cards */
+.topicGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.topicCard {
+  background-color: #f8f9fa;
+  color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1.1em;
+  cursor: pointer;
+  border: 2px solid #e9ecef;
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80px;
+}
+
+/* Hover effect */
+.topicCard:hover {
+  background-color: #e2e6ea;
+  border-color: #007bff;
+  transform: translateY(-2px); /* Slight lift */
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.1);
+}

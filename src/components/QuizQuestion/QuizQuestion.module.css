@@ -1,0 +1,44 @@
+/* src/components/QuizQuestion/QuizQuestion.module.css */
+.questionCard {
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+  background-color: white;
+}
+
+.questionText {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.optionsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+  font-size: 1em;
+  text-align: left;
+}
+
+.option:hover {
+  background-color: #f0f0f0; /* Light hover background */
+  border-color: #999;
+}
+
+.selected {
+  background-color: #d0eaff; /* A light blue for selected state */
+  border-color: #007bff; /* Primary blue border */
+  font-weight: bold;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Subtle glow on selection */
+}

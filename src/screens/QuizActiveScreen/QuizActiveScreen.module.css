@@ -1,0 +1,30 @@
+/* src/screens/QuizActiveScreen/QuizActiveScreen.module.css */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Progress Bar Styling */
+.progressBar {
+  height: 8px;
+  background-color: #e9ecef; /* Light background */
+  border-radius: 4px;
+  margin-bottom: 30px;
+  overflow: hidden; /* Ensures the fill stays within bounds */
+}
+
+.progressFill {
+  height: 100%;
+  background-color: #28a745; /* Green color for progress */
+  border-radius: 4px;
+  transition: width 0.3s ease-in-out;
+}
+
+/* Navigation Controls Styling */
+.navigationControls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding: 0 10px;
+}

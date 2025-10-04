@@ -1,0 +1,60 @@
+/* src/screens/FeedbackScreen/FeedbackScreen.module.css */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+  padding: 40px 30px;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.scoreTitle {
+  color: #007bff;
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+.topicSummary {
+    font-style: italic;
+    color: #6c757d;
+    margin-bottom: 25px;
+}
+
+.scoreBox {
+  font-size: 1.8em;
+  margin: 25px 0;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f0f8ff; /* Light background for visibility */
+  border: 2px solid #007bff;
+  display: inline-block;
+}
+
+.score {
+  font-weight: 700;
+  color: #28a745; /* Success color for the actual score */
+  margin-left: 5px;
+}
+
+.feedbackArea {
+  margin: 40px 0;
+  padding: 25px;
+  background: #e9f7e9; /* Soft green background for the AI message */
+  border-radius: 10px;
+  text-align: left;
+  border-left: 5px solid #28a745; /* Green emphasis bar */
+}
+
+.feedbackArea h3 {
+    color: #28a745;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.feedbackText {
+  font-style: italic;
+  line-height: 1.6;
+  color: #444;
+}

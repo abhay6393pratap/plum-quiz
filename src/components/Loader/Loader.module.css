@@ -1,0 +1,31 @@
+/* src/components/Loader/Loader.module.css */
+/* A basic CSS loading spinner */
+.loaderContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  /* Ensure it takes up enough space on the screen */
+  min-height: 200px; 
+}
+
+.spinner {
+  border: 4px solid #f3f3f3; /* Light grey base */
+  border-top: 4px solid #007bff; /* Blue spin color (Primary color theme) */
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loaderContainer p {
+    font-size: 1.1em;
+    color: #555;
+}
